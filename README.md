@@ -21,3 +21,9 @@ Role boundaries keep candidate-facing preparation separate from course and conte
 I develop the platform across the public site, application interfaces and Laravel backend.
 
 The public site shows the training formats and initial assessment entry point.
+
+## Screenshots
+
+<img src="assets/showcase/desktop.jpg" alt="Public TCF Canada preparation site on desktop" width="720">
+
+<img src="assets/showcase/mobile.jpg" alt="Public assessment and training entry points at a mobile width" width="250">

@@ -24,18 +24,18 @@ The public site shows the training formats and initial assessment entry point.
 
 ## Screenshots
 
-<p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Public landing page"></p>
-<p align="center"><img src="assets/screens/cand-dashboard-desktop.webp" width="88%" alt="Candidate dashboard"></p>
-<p align="center"><img src="assets/screens/admin-corr-desktop.webp" width="88%" alt="AI pre-corrections with human override"></p>
-<p align="center"><img src="assets/screens/admin-dashboard-desktop.webp" width="88%" alt="Admin control center"></p>
+<p align="center"><img src="assets/screens/tcf-landing-desktop.webp" width="88%" alt="Public landing page"></p>
+<p align="center"><img src="assets/screens/tcf-cand-dashboard-desktop.webp" width="88%" alt="Candidate dashboard"></p>
+<p align="center"><img src="assets/screens/tcf-admin-corr-desktop.webp" width="88%" alt="AI pre-corrections with human override"></p>
+<p align="center"><img src="assets/screens/tcf-admin-dashboard-desktop.webp" width="88%" alt="Admin control center"></p>
 <p align="center">
-  <img src="assets/screens/landing-mobile.webp" width="30%" alt="Landing page on mobile">
-  <img src="assets/screens/cand-result-mobile.webp" width="30%" alt="Placement test result on mobile">
-  <img src="assets/screens/calendar-mobile.webp" width="30%" alt="Session calendar on mobile">
+  <img src="assets/screens/tcf-landing-mobile.webp" width="30%" alt="Landing page on mobile">
+  <img src="assets/screens/tcf-cand-result-mobile.webp" width="30%" alt="Placement test result on mobile">
+  <img src="assets/screens/tcf-calendar-mobile.webp" width="30%" alt="Session calendar on mobile">
 </p>
 <p align="center">
-  <img src="assets/screens/cand-dashboard-mobile.webp" width="30%" alt="Candidate dashboard on mobile">
-  <img src="assets/screens/admin-dashboard-mobile.webp" width="30%" alt="Admin dashboard on mobile">
+  <img src="assets/screens/tcf-cand-dashboard-mobile.webp" width="30%" alt="Candidate dashboard on mobile">
+  <img src="assets/screens/tcf-admin-dashboard-mobile.webp" width="30%" alt="Admin dashboard on mobile">
 </p>
 
 <sub>Screenshots come from a local build with fictional demo data (invented candidates, example.com addresses, stored demo corrections).</sub>

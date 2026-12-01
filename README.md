@@ -36,7 +36,6 @@ The public site shows the training formats and initial assessment entry point.
 </p>
 <p align="center">
   <img src="assets/screens/cand-dashboard-mobile.webp" width="30%" alt="Candidate dashboard on mobile">
-  <img src="assets/screens/cand-apps-mobile.webp" width="30%" alt="Pedagogical applications on mobile">
   <img src="assets/screens/admin-dashboard-mobile.webp" width="30%" alt="Admin dashboard on mobile">
 </p>
 

@@ -26,9 +26,8 @@ The public site shows the training formats and initial assessment entry point.
 
 <p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Public landing page"></p>
 <p align="center"><img src="assets/screens/cand-dashboard-desktop.webp" width="88%" alt="Candidate dashboard"></p>
-<p align="center">
-  <img src="assets/screens/admin-corr-desktop.webp" width="49%" alt="AI pre-corrections with human override"> <img src="assets/screens/admin-dashboard-desktop.webp" width="49%" alt="Admin control center">
-</p>
+<p align="center"><img src="assets/screens/admin-corr-desktop.webp" width="88%" alt="AI pre-corrections with human override"></p>
+<p align="center"><img src="assets/screens/admin-dashboard-desktop.webp" width="88%" alt="Admin control center"></p>
 <p align="center">
   <img src="assets/screens/landing-mobile.webp" width="30%" alt="Landing page on mobile">
   <img src="assets/screens/cand-result-mobile.webp" width="30%" alt="Placement test result on mobile">
